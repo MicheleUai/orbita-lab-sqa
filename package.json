@@ -1,0 +1,28 @@
+{
+  "name": "orbita-lab-sqa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=11 <12"
+  },
+  "scripts": {
+    "dev": "http-server public -a 127.0.0.1 -p 5173 -c-1 -d false -i true",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "check": "npm run test && npm run lint && npm run format:check && npm run audit",
+    "audit": "node scripts/security-audit.js",
+    "audit:history": "node scripts/security-audit.js --history"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "globals": "17.14.0",
+    "http-server": "14.1.1",
+    "prettier": "3.10.1"
+  }
+}
