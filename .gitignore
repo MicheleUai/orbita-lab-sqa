@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Logs
+*.log
+
+# Arquivos gerados
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+
+# Relatorios de testes
+test-results/
+playwright-report/
+
+# Previews e arquivos de referencia
+previews/
+docs/assets/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configuracoes locais
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+dist/
+**/assets/
+package-lock.json
+.env
+.env.*
+!.env.example
