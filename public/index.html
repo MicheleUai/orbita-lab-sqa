@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Demonstração acadêmica SQA com dados fictícios, API local e cenários de teste."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; connect-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    />
+    <title>Lista de espera presencial | Órbita Lab</title>
+    <link rel="stylesheet" href="style.css?v=3" />
+    <script type="module" src="script.js?v=8"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header" id="topo">
+      <a class="brand" href="#topo" aria-label="Órbita Lab — início"
+        >ÓRBITA <span>LAB</span></a
+      >
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#sobre">Conheça o curso</a><a href="#contato">Contato</a
+        ><a class="nav-buy" href="#lista-de-espera">Lista de espera</a>
+      </nav>
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu-mobile"
+        aria-label="Abrir menu"
+      >
+        <span></span><span></span>
+      </button>
+      <nav
+        class="mobile-nav"
+        id="menu-mobile"
+        aria-label="Navegação móvel"
+        hidden
+      >
+        <a href="#sobre">Conheça o curso</a><a href="#contato">Contato</a
+        ><a class="nav-buy" href="#lista-de-espera">Lista de espera</a>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section class="waitlist-hero" aria-labelledby="hero-title">
+        <div class="grid-glow" aria-hidden="true"></div>
+        <div class="waitlist-layout">
+          <div class="hero-copy" id="sobre">
+            <p class="eyebrow">Formação presencial</p>
+            <h1 id="hero-title">
+              Prepare-se para a <span>próxima turma presencial.</span>
+            </h1>
+            <p class="lead">
+              Entre na lista de espera e seja um dos primeiros a receber
+              informações sobre a próxima turma do curso Introdução à Qualidade
+              de Software.
+            </p>
+            <p class="course-logo">
+              Aprendizado experimental<br /><strong
+                >Qualidade em cada etapa.</strong
+              >
+            </p>
+          </div>
+          <section
+            class="waitlist-card"
+            id="lista-de-espera"
+            aria-labelledby="form-title"
+          >
+            <h2 id="form-title">Seu próximo passo começa aqui.</h2>
+            <p class="form-intro" id="form-intro">
+              Projeto acadêmico independente. Use somente os exemplos fictícios.
+              Nenhuma inscrição ou comunicação real será realizada.
+            </p>
+            <form id="waitlist-form" aria-describedby="form-intro">
+              <div class="demo-controls">
+                <label for="scenario">Cenário da Mock API</label>
+                <select id="scenario" name="scenario">
+                  <option value="automatic">
+                    Automático: sucesso, duplicidade e limite
+                  </option>
+                  <option value="duplicate">Duplicidade (409)</option>
+                  <option value="invalid">Dados inválidos (422)</option>
+                  <option value="network">Falha de rede simulada</option>
+                  <option value="rateLimited">Rate Limiting (429)</option>
+                </select>
+                <button type="button" id="fill-demo">
+                  Preencher exemplo fictício
+                </button>
+                <button type="button" id="reset-demo">
+                  Reiniciar demonstração
+                </button>
+              </div>
+              <div class="form-fields">
+                <div class="field">
+                  <label for="name">Nome completo</label
+                  ><input
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    maxlength="120"
+                    required
+                    placeholder="Seu nome e sobrenome"
+                    aria-describedby="name-error"
+                  /><span class="field-error" id="name-error"></span>
+                </div>
+                <div class="field">
+                  <label for="whatsapp">WhatsApp</label
+                  ><input
+                    id="whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    maxlength="25"
+                    required
+                    placeholder="(31) 99999-9999"
+                    aria-describedby="whatsapp-error"
+                  /><span class="field-error" id="whatsapp-error"></span>
+                </div>
+                <div class="field">
+                  <label for="email">E-mail</label
+                  ><input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                    placeholder="voce@exemplo.com"
+                    aria-describedby="email-error"
+                  /><span class="field-error" id="email-error"></span>
+                </div>
+                <div class="field">
+                  <label for="city">Cidade</label
+                  ><input
+                    id="city"
+                    name="city"
+                    autocomplete="address-level2"
+                    maxlength="100"
+                    required
+                    placeholder="Sua cidade"
+                    aria-describedby="city-error"
+                  /><span class="field-error" id="city-error"></span>
+                </div>
+              </div>
+              <div class="consent-row">
+                <input
+                  id="consent"
+                  name="consent"
+                  type="checkbox"
+                  required
+                  aria-labelledby="consent-copy"
+                  aria-describedby="consent-error"
+                />
+                <div class="consent-copy" id="consent-copy">
+                  <label for="consent">Li a</label>
+                  <a
+                    href="politica-de-privacidade.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Política de Privacidade</a
+                  >
+                  <label for="consent"
+                    >e entendo que esta é uma simulação local, com dados
+                    exclusivamente fictícios e sem comunicação externa.</label
+                  >
+                </div>
+              </div>
+              <span class="field-error" id="consent-error"></span>
+
+              <button
+                class="cta-choice-button cta-choice-button--primary"
+                id="waitlist-button"
+                type="submit"
+                disabled
+              >
+                Simular entrada na lista
+              </button>
+              <p
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                tabindex="-1"
+              ></p>
+              <noscript
+                ><p>
+                  Ative o JavaScript para testar a simulação local.
+                </p></noscript
+              >
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer demo-footer" id="contato">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <a class="brand" href="#topo">ÓRBITA <span>LAB</span></a>
+          <p class="footer-tagline">Laboratório fictício de aprendizado</p>
+          <p class="footer-description">
+            Portfólio acadêmico de Software Quality Assurance. Interface
+            responsiva, testes reproduzíveis e isolamento de serviços externos.
+          </p>
+        </div>
+        <nav class="footer-column" aria-label="Projeto">
+          <h2>Explore a demonstração</h2>
+          <a href="#sobre">Sobre o projeto</a
+          ><a href="#lista-de-espera">Testar cenários</a
+          ><a href="politica-de-privacidade.html"
+            >Dados e privacidade da demo</a
+          >
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Órbita Lab · Marca fictícia · Demonstração SQA</p>
+      </div>
+    </footer>
+  </body>
+</html>
